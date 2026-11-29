@@ -1,4 +1,5 @@
 // ===== EDIT YOUR PLANS HERE =====
+// ===== EDIT YOUR PLANS HERE =====
 const DISCORD_LINK = "https://discord.gg/YOUR-INVITE";
 
 const plans = {
@@ -21,20 +22,27 @@ const plans = {
 
 const grid = document.getElementById("plan-grid");
 const buttons = document.querySelectorAll(".toggle-btn");
+const CHECK = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 
 function renderPlans(duration) {
-  const label = duration === 1 ? "1 Month" : "3 Months";
+  const label = duration === 1 ? "1 month duration" : "3 months duration";
 
   grid.innerHTML = plans[duration].map(function (p) {
-    const per = (p.price / p.boosts).toFixed(2);
+    const features = [
+      "Instant delivery",
+      p.popular ? "Priority support" : "24/7 support",
+      duration + "-month duration"
+    ];
     return (
       '<div class="plan-card' + (p.popular ? " featured" : "") + '">' +
+        '<h3 class="plan-title">' + p.boosts + 'x Boosts</h3>' +
+        '<p class="plan-duration">' + label + '</p>' +
+        '<div class="plan-price">&pound;' + p.price.toFixed(2) + '</div>' +
+        '<ul class="plan-features">' +
+          features.map(function (f) { return '<li>' + CHECK + f + '</li>'; }).join("") +
+        '</ul>' +
+        '<a class="btn plan-btn" href="' + DISCORD_LINK + '" target="_blank" rel="noopener">Purchase</a>' +
         (p.popular ? '<span class="badge">Most Popular</span>' : "") +
-        '<div class="plan-boosts">' + p.boosts + 'x</div>' +
-        '<div class="plan-label">Boosts &middot; ' + label + '</div>' +
-        '<div class="plan-price">&pound;' + p.price + '</div>' +
-        '<div class="plan-meta">&pound;' + per + ' per boost</div>' +
-        '<a class="btn" href="' + DISCORD_LINK + '" target="_blank" rel="noopener">Order Now</a>' +
       '</div>'
     );
   }).join("");
