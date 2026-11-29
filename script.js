@@ -1,5 +1,6 @@
 // ===== EDIT YOUR PLANS HERE =====
 // ===== EDIT YOUR PLANS HERE =====
+// ===== EDIT YOUR PLANS HERE =====
 const DISCORD_LINK = "https://discord.gg/YOUR-INVITE";
 
 const plans = {
