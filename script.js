@@ -1,6 +1,4 @@
 // ===== EDIT YOUR PLANS HERE =====
-// ===== EDIT YOUR PLANS HERE =====
-// ===== EDIT YOUR PLANS HERE =====
 const DISCORD_LINK = "https://discord.gg/YOUR-INVITE";
 
 const plans = {
@@ -36,6 +34,7 @@ function renderPlans(duration) {
     ];
     return (
       '<div class="plan-card' + (p.popular ? " featured" : "") + '">' +
+        (p.popular ? '<span class="badge">Most Popular</span>' : "") +
         '<h3 class="plan-title">' + p.boosts + 'x Boosts</h3>' +
         '<p class="plan-duration">' + label + '</p>' +
         '<div class="plan-price">&pound;' + p.price.toFixed(2) + '</div>' +
@@ -43,7 +42,6 @@ function renderPlans(duration) {
           features.map(function (f) { return '<li>' + CHECK + f + '</li>'; }).join("") +
         '</ul>' +
         '<a class="btn plan-btn" href="' + DISCORD_LINK + '" target="_blank" rel="noopener">Purchase</a>' +
-        (p.popular ? '<span class="badge">Most Popular</span>' : "") +
       '</div>'
     );
   }).join("");
