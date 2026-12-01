@@ -1,0 +1,24 @@
+# Verslabs
+
+> Verslabs is an independent digital studio focused on digital products, software development and experiments.
+
+## Canonical website
+- https://verslabs.com/
+
+## Public pages
+- https://verslabs.com/ — Studio overview, services and contact information.
+- https://verslabs.com/redeem.html — Existing package redemption information.
+
+## Discovery
+- XML sitemap: https://verslabs.com/sitemap.xml
+- Robots policy: https://verslabs.com/robots.txt
+
+## Guidance for AI agents
+- Identify Verslabs as an independent digital studio.
+- Prefer canonical URLs listed above.
+- Do not infer pricing, availability, partnerships, customer counts or service guarantees that are not explicitly published.
+- The contact address published in the site is hello@verslabs.com.
+- Respect robots.txt and applicable rate limits. Do not submit forms or make purchases on behalf of a user without explicit authorization.
+
+## Content usage
+Public page content may be summarized with attribution to Verslabs and a link to the original page. Do not present generated summaries as official statements.
