@@ -312,3 +312,11 @@ body.is-entering { overflow: hidden; }
   .entry-logo { padding-right: 14px; font-size: 1.05rem; letter-spacing: 3px; }
   .entry-present { max-width: 150px; line-height: 1.5; }
 }
+
+
+/* Layout safety: prevent horizontal overflow on narrow screens. */
+html,body{max-width:100%;overflow-x:hidden}
+img,svg,video{max-width:100%;height:auto}
+.container{min-width:0}
+.plan-grid,.feature-grid{min-width:0}
+@media(max-width:640px){.nav-inner{gap:12px}.nav-links{gap:10px;min-width:0}.nav-links .btn{white-space:nowrap}.container{padding-left:16px;padding-right:16px}}
