@@ -1,5 +1,5 @@
 // ===== EDIT YOUR PLANS HERE =====
-const DISCORD_LINK = "https://discord.gg/YOUR-INVITE";
+const DISCORD_LINK = "https://discord.gg/XZdhuUTAbY";
 
 const plans = {
   1: [
@@ -58,14 +58,3 @@ buttons.forEach(function (btn) {
 document.getElementById("year").textContent = new Date().getFullYear();
 renderPlans(1);
 
-// Simple intro animation. The original plan selector and page behaviour are untouched.
-(function startVerslabsIntro() {
-  const screen = document.getElementById("entry-screen");
-  if (!screen) return;
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  window.setTimeout(function () {
-    screen.classList.add("is-finished");
-    document.body.classList.remove("is-entering");
-    window.setTimeout(function () { screen.remove(); }, 700);
-  }, reducedMotion ? 100 : 1450);
-})();
