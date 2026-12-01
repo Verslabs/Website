@@ -282,3 +282,33 @@ body.is-entering { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .entry-screen, .entry-logo, .entry-loader span { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+
+/* Intro lockup: Verslabs wordmark presenting Nitro Boosts. */
+.entry-lockup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  animation: entry-rise .7s ease both;
+}
+.entry-logo {
+  padding-right: 22px;
+  border-right: 1px solid #303030;
+  white-space: nowrap;
+}
+.entry-present {
+  color: #a4a4a4;
+  font-size: clamp(.85rem, 2.4vw, 1rem);
+  letter-spacing: .2px;
+}
+.entry-present strong {
+  color: #fff;
+  font-weight: 650;
+}
+.entry-lockup .entry-logo { animation: none; }
+@media (max-width: 480px) {
+  .entry-lockup { gap: 14px; }
+  .entry-logo { padding-right: 14px; font-size: 1.05rem; letter-spacing: 3px; }
+  .entry-present { max-width: 150px; line-height: 1.5; }
+}
