@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://verslabs.com/sitemap.xml
+Sitemap: https://verslabs.eu.org/sitemap.xml
